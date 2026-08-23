@@ -5,7 +5,7 @@ a = Analysis(
     ['main.py'],
     pathex=[],
     binaries=[],
-    datas=[('empty.ico', 'assets')],
+    datas=[],
     hiddenimports=['settings', 'customtkinter', 'time'],
     hookspath=[],
     hooksconfig={},

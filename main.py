@@ -6,9 +6,8 @@ class App(ctk.CTk):
     def __init__(self):
         super().__init__(fg_color = 'black')
 
-        # get rid of title and icon (not really needed because window is borderless)
+        # get rid of title (not really needed because window is borderless)
         self.title('')
-        self.iconbitmap('empty.ico')
 
         # set the app size and location
         self.geometry('380x160+10+40')
